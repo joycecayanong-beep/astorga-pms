@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Astorga PMS</title>
+<meta name="apple-mobile-web-app-title" content="Astorga PMS">
+<meta name="theme-color" content="#10285f">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="manifest" href="manifest.json">
+<script>
+  var APP='https://script.google.com/a/macros/deped.gov.ph/s/AKfycbzDr51_q8RA2JfEXQjaw7Nwgse6QUDHsMIvop72aaZgB6y8X_xp_gpKFVYC7Ne5Fm11/exec';
+  if (location.search.indexOf('launch=1') >= 0) { location.replace(APP); }
+  else { try { history.replaceState(null, '', '?launch=1'); } catch (e) {} }
+</script>
+<style>
+  *{box-sizing:border-box}body{margin:0;font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:linear-gradient(180deg,#10285f,#0b5e58);color:#fff;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:18px}
+  .c{max-width:420px;width:100%;background:#fff;color:#1d2939;border-radius:18px;overflow:hidden;box-shadow:0 12px 40px rgba(0,0,0,.3)}
+  .b{height:120px;background:linear-gradient(135deg,#10285f,#0b5e58);display:flex;align-items:center;justify-content:center;font:900 30px/1 Arial Black,Arial,sans-serif;letter-spacing:1px}.b span{margin:0 1px}
+  .in{padding:20px 22px 24px;text-align:center}
+  .ic{width:76px;height:76px;border-radius:18px;margin:-58px auto 10px;display:block;border:4px solid #fff;box-shadow:0 4px 14px rgba(0,0,0,.2)}
+  h1{font-size:20px;margin:6px 0 4px;color:#10285f}p{margin:0 0 14px;color:#475467;font-size:14px;line-height:1.5}
+  .btn{display:block;background:#0b5e58;color:#fff;text-decoration:none;font-weight:700;padding:15px;border-radius:12px;font-size:17px}
+  .how{text-align:left;background:#f2f7f7;border-radius:12px;padding:12px 14px;margin-top:16px;font-size:13.5px;color:#344054}
+  .how b{color:#10285f}.how ol{margin:6px 0 0;padding-left:18px}.how li{margin:3px 0}
+  .ft{font-size:12px;color:#98a2b3;margin-top:14px}
+</style></head>
+<body><div class="c"><div class="b"><span style="color:#e62e34">I</span><span style="color:#e62e34">&#10084;</span><span style="color:#f58020">AS</span><span style="color:#fac41e">TOR</span><span style="color:#f0f0f0">GA</span>&nbsp;<span style="color:#3f7bff">N</span><span style="color:#8a6ce0">HS</span></div><div class="in">
+<img class="ic" src="icon-192.png" alt="Astorga PMS">
+<h1>Welcome to Astorga NHS<br>Personnel Management System</h1>
+<p>File leave, pass and locator slips, check your credits, the leave calendar and your 201 file.</p>
+<a class="btn" href="https://script.google.com/a/macros/deped.gov.ph/s/AKfycbzDr51_q8RA2JfEXQjaw7Nwgse6QUDHsMIvop72aaZgB6y8X_xp_gpKFVYC7Ne5Fm11/exec">Open the system</a>
+<div class="how"><b>📱 Put it on your phone (one time):</b>
+<ol id="steps"></ol></div>
+<div class="ft">Log in with your DepEd Google account and your 4-digit PIN from the AO.<br>Astorga National High School · Administrative Office</div>
+</div></div>
+<script>
+  var ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
+  document.getElementById('steps').innerHTML = ios
+    ? '<li>Open this page in <b>Safari</b>.</li><li>Tap <b>Share</b> (square with arrow up).</li><li>Tap <b>Add to Home Screen</b>, then <b>Add</b>.</li>'
+    : '<li>Open this page in <b>Chrome</b>.</li><li>Tap <b>⋮</b> (top right).</li><li>Tap <b>Add to Home screen</b>, then <b>Add</b>.</li>';
+</script>
+</body></html>
